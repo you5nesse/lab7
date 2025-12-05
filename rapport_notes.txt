@@ -1,0 +1,31 @@
+=== Rapport des notes ===
+Nombre d'étudiants : 10
+Notes originales : [12, 9, 15, 8, 17, 7, 19, 10, 14, 16]
+Top 3 des notes : [19, 17, 16]
+Notes après bonus : [13, 10, 16, 9, 18, 8, 20, 11, 15, 17]
+Notes sur 100 : [60.0, 45.0, 75.0, 40.0, 85.0, 35.0, 95.0, 50.0, 70.0, 80.0]
+Max des notes: 19.00 ,Min des notes: 7.00
+Moyenne initiale : 12.70
+Moyenne après bonus : 13.70
+Notes ≥ 12 : [12, 15, 17, 19, 14, 16] (soit 6 étudiants)
+Détails par étudiant :
+  Étudiant 01 — note 12.00 → bonus 13.00
+  → est valide
+  Étudiant 02 — note  9.00 → bonus 10.00
+  → va passer un rattrapage
+  Étudiant 03 — note 15.00 → bonus 16.00
+  → est valide
+  Étudiant 04 — note  8.00 → bonus  9.00
+  → va passer un rattrapage
+  Étudiant 05 — note 17.00 → bonus 18.00
+  → est valide
+  Étudiant 06 — note  7.00 → bonus  8.00
+  → va passer un rattrapage
+  Étudiant 07 — note 19.00 → bonus 20.00
+  → est valide
+  Étudiant 08 — note 10.00 → bonus 11.00
+  → va passer un rattrapage
+  Étudiant 09 — note 14.00 → bonus 15.00
+  → est valide
+  Étudiant 10 — note 16.00 → bonus 17.00
+  → est valide
